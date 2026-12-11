@@ -99,7 +99,7 @@ return {
       -- layout_config = {
       --   prompt_position = "bottom",
       -- },
-      -- sorting_strategy = "ascending",
+      -- -- sorting_strategy = "ascending",
       winblend = 0,
       file_ignore_patterns = {
         "%.git[/\\]",
