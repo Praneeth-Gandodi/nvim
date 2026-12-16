@@ -15,7 +15,7 @@ return {
         moon = {
           base = "#000000", -- main editor background
           _nc = "#000000", -- inactive windows
-          surface = "#0d0d0d", -- floats, panels, statusline
+          surface = "#000000", -- floats, panels, statusline, explorer sidebar
           overlay = "#1c1c1c", -- cursorline, selections
           highlight_low = "#141414",
           highlight_med = "#2a2a2a",
