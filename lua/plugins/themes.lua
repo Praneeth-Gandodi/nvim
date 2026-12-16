@@ -1,8 +1,27 @@
 return {
   {
-    {
-      "rose-pine/neovim",
-      lazy = true,
+    "rose-pine/neovim",
+    name = "rose-pine",
+    lazy = true,
+    opts = {
+      variant = "moon", -- darkest variant, same as Primeagen's `rose-pine-moon`
+      dark_variant = "moon",
+      styles = {
+        transparency = false, -- solid background, no see-through
+      },
+      -- Black background (Primeagen-style): keep Rose Pine's syntax colors,
+      -- but make the editor background pure black instead of #232136.
+      palette = {
+        moon = {
+          base = "#000000", -- main editor background
+          _nc = "#000000", -- inactive windows
+          surface = "#0d0d0d", -- floats, panels, statusline
+          overlay = "#1c1c1c", -- cursorline, selections
+          highlight_low = "#141414",
+          highlight_med = "#2a2a2a",
+          highlight_high = "#3a3a3a",
+        },
+      },
     },
   },
   -- { "rebelot/kanagawa.nvim", lazy = true },
