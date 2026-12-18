@@ -22,6 +22,11 @@ return {
           highlight_high = "#3a3a3a",
         },
       },
+      -- Make visual selection clearly visible on pure black (default is a
+      -- faint 15% iris tint: #1d1923).
+      highlight_groups = {
+        Visual = { bg = "#56526e", blend = 100 },
+      },
     },
   },
   -- { "rebelot/kanagawa.nvim", lazy = true },
